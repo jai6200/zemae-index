@@ -1,0 +1,31 @@
+{
+  "version": "3.0.0",
+  "activeTag": "v1.0.0",
+  "githubUser": "jai6200",
+  "maxRepos": 100,
+  "maxPacksPerRepo": 200,
+  "totalCapacity": 20000,
+  "totalPacks": 5,
+  "activeShards": 2,
+  "generatedAt": "2026-12-11T15:55:39.454Z",
+  "shards": [
+    {
+      "shardNumber": 1,
+      "repoName": "zemae-3d-parallax-01",
+      "category": "3d_parallax",
+      "active": true,
+      "packCount": 2,
+      "catalogRelPath": "zemae-3d-parallax-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-3d-parallax-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 2,
+      "repoName": "zemae-themes-01",
+      "category": "themes",
+      "active": true,
+      "packCount": 3,
+      "catalogRelPath": "zemae-themes-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-themes-01@v1.0.0/catalog.json"
+    }
+  ]
+}
