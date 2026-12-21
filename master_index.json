@@ -1,0 +1,193 @@
+{
+  "version": "3.0.0",
+  "activeTag": "v1.0.0",
+  "githubUser": "jai6200",
+  "maxRepos": 100,
+  "maxPacksPerRepo": 200,
+  "totalCapacity": 20000,
+  "totalPacks": 630,
+  "activeShards": 20,
+  "generatedAt": "2026-12-21T08:36:28.409Z",
+  "shards": [
+    {
+      "shardNumber": 1,
+      "repoName": "zemae-3d-launcher-01",
+      "category": "3d_launcher",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-3d-launcher-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-3d-launcher-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 2,
+      "repoName": "zemae-icon-packs-01",
+      "category": "icon_packs",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-icon-packs-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-icon-packs-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 3,
+      "repoName": "zemae-lock-screen-01",
+      "category": "lock_screen",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-lock-screen-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-lock-screen-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 4,
+      "repoName": "zemae-notif-panel-01",
+      "category": "notif_panel",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-notif-panel-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-notif-panel-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 5,
+      "repoName": "zemae-control-center-01",
+      "category": "control_center",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-control-center-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-control-center-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 6,
+      "repoName": "zemae-status-bar-01",
+      "category": "status_bar",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-status-bar-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-status-bar-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 7,
+      "repoName": "zemae-app-drawer-01",
+      "category": "app_drawer",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-app-drawer-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-app-drawer-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 8,
+      "repoName": "zemae-fonts-01",
+      "category": "fonts",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-fonts-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-fonts-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 9,
+      "repoName": "zemae-keyboard-01",
+      "category": "keyboard",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-keyboard-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-keyboard-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 10,
+      "repoName": "zemae-charging-01",
+      "category": "charging",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-charging-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-charging-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 11,
+      "repoName": "zemae-edge-lighting-01",
+      "category": "edge_lighting",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-edge-lighting-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-edge-lighting-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 12,
+      "repoName": "zemae-live-wallpaper-01",
+      "category": "live_wallpaper",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-live-wallpaper-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-live-wallpaper-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 13,
+      "repoName": "zemae-widgets-01",
+      "category": "widgets",
+      "active": true,
+      "packCount": 40,
+      "catalogRelPath": "zemae-widgets-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-widgets-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 14,
+      "repoName": "zemae-folders-01",
+      "category": "folders",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-folders-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-folders-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 15,
+      "repoName": "zemae-call-screen-01",
+      "category": "call_screen",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-call-screen-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-call-screen-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 16,
+      "repoName": "zemae-themes-02",
+      "category": "themes",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-themes-02/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-themes-02@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 17,
+      "repoName": "zemae-volume-panel-01",
+      "category": "volume_panel",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-volume-panel-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-volume-panel-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 18,
+      "repoName": "zemae-stickers-01",
+      "category": "stickers",
+      "active": true,
+      "packCount": 50,
+      "catalogRelPath": "zemae-stickers-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-stickers-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 19,
+      "repoName": "zemae-gestures-01",
+      "category": "gestures",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-gestures-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-gestures-01@v1.0.0/catalog.json"
+    },
+    {
+      "shardNumber": 20,
+      "repoName": "zemae-multitasking-01",
+      "category": "multitasking",
+      "active": true,
+      "packCount": 30,
+      "catalogRelPath": "zemae-multitasking-01/catalog.json",
+      "catalogUrl": "https://cdn.jsdelivr.net/gh/jai6200/zemae-multitasking-01@v1.0.0/catalog.json"
+    }
+  ]
+}

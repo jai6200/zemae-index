@@ -1,0 +1,97 @@
+{
+    "schemaVersion":  "1.0",
+    "updatedAt":  "2026-12-21T08:36:28Z",
+    "latestNotificationId":  "notif_20261221_001",
+    "items":  [
+                  {
+                      "id":  "notif_20261221_001",
+                      "packId":  "zemae_themes_02_imperial_emerald_th",
+                      "categoryId":  "16_themes",
+                      "title":  "Imperial Emerald",
+                      "i18nTitle":  {
+                                        "en":  "Imperial Emerald",
+                                        "hi":  "इंपीरियल एमराल्ड 3D",
+                                        "es":  "Esmeralda Imperial 3D",
+                                        "ar":  "الزمرد الإمبراطوري 3D",
+                                        "id":  "Zamrud Kekaisaran 3D",
+                                        "pt":  "Esmeralda Imperial 3D"
+                                    },
+                      "badge":  "NEW • 2-Ad Unlock",
+                      "adCost":  2,
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-themes-02@v1.0.0/packs/zemae_themes_02_imperial_emerald_th/thumb.webp",
+                      "publishedAt":  "2026-12-21T08:36:28Z"
+                  },
+                  {
+                      "id":  "notif_20261221_002",
+                      "packId":  "zemae_3d_launcher_01_royal_gold_vault",
+                      "categoryId":  "01_3d_launcher",
+                      "title":  "Royal Gold Vault",
+                      "i18nTitle":  {
+                                        "en":  "Royal Gold Vault",
+                                        "hi":  "रॉयल गोल्ड वॉल्ट 3D",
+                                        "es":  "Bóveda de Oro Real",
+                                        "ar":  "خزنة الذهب الملكية",
+                                        "id":  "Brankas Emas Kerajaan",
+                                        "pt":  "Cofre de Ouro Real"
+                                    },
+                      "badge":  "NEW • 2-Ad Unlock",
+                      "adCost":  2,
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-3d-launcher-01@v1.0.0/packs/zemae_3d_launcher_01_royal_gold_vault/thumb.webp",
+                      "publishedAt":  "2026-12-21T08:36:28Z"
+                  },
+                  {
+                      "id":  "notif_20261221_003",
+                      "packId":  "zemae_live_wallpaper_01_royal_gold_silk_lw",
+                      "categoryId":  "02_live_wallpaper",
+                      "title":  "Liquid Gold Silk",
+                      "i18nTitle":  {
+                                        "en":  "Liquid Gold Silk",
+                                        "hi":  "रॉयल गोल्ड सिल्क लाइव",
+                                        "es":  "Seda de Oro Real",
+                                        "ar":  "حرير الذهب الملكي",
+                                        "id":  "Sutra Emas Kerajaan",
+                                        "pt":  "Seda de Ouro Real"
+                                    },
+                      "badge":  "NEW • 2-Ad Unlock",
+                      "adCost":  2,
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-live-wallpaper-01@v1.0.0/packs/zemae_live_wallpaper_01_royal_gold_silk_lw/thumb.webp",
+                      "publishedAt":  "2026-12-21T08:36:28Z"
+                  },
+                  {
+                      "id":  "notif_20261221_004",
+                      "packId":  "zemae_icon_packs_01_royal_baroque_gold",
+                      "categoryId":  "03_icon_packs",
+                      "title":  "Royal Baroque Gold",
+                      "i18nTitle":  {
+                                        "en":  "Royal Baroque Gold",
+                                        "hi":  "रॉयल बारोक गोल्ड आइकन",
+                                        "es":  "Iconos Barrocos de Oro",
+                                        "ar":  "أيقونات الباروك الذهبية",
+                                        "id":  "Ikon Barok Emas Kerajaan",
+                                        "pt":  "Ícones Barroco Ouro Real"
+                                    },
+                      "badge":  "NEW • 2-Ad Unlock",
+                      "adCost":  2,
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-icon-packs-01@v1.0.0/packs/zemae_icon_packs_01_royal_baroque_gold/thumb.webp",
+                      "publishedAt":  "2026-12-21T08:36:28Z"
+                  },
+                  {
+                      "id":  "notif_20261221_005",
+                      "packId":  "zemae_gestures_01_royal_gold_ribbon_gs",
+                      "categoryId":  "19_gestures",
+                      "title":  "Royal Gold Ribbon",
+                      "i18nTitle":  {
+                                        "en":  "Royal Gold Ribbon",
+                                        "hi":  "रॉयल गोल्ड रिबन जेस्चर",
+                                        "es":  "Gesto Cinta de Oro",
+                                        "ar":  "إيماءة الشريط الذهبي",
+                                        "id":  "Gestur Pita Emas",
+                                        "pt":  "Gesto Fita de Ouro"
+                                    },
+                      "badge":  "NEW • 2-Ad Unlock",
+                      "adCost":  2,
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-gestures-01@v1.0.0/packs/zemae_gestures_01_royal_gold_ribbon_gs/thumb.webp",
+                      "publishedAt":  "2026-12-21T08:36:28Z"
+                  }
+              ]
+}
