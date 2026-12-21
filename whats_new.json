@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "updatedAt":  "2026-12-21T08:36:28Z",
+    "updatedAt":  "2026-12-21T12:10:00Z",
     "latestNotificationId":  "notif_20261221_001",
     "items":  [
                   {
@@ -18,8 +18,8 @@
                                     },
                       "badge":  "NEW • 2-Ad Unlock",
                       "adCost":  2,
-                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-themes-02@v1.0.0/packs/zemae_themes_02_imperial_emerald_th/thumb.webp",
-                      "publishedAt":  "2026-12-21T08:36:28Z"
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-themes-02@v1.0.1/packs/zemae_themes_02_imperial_emerald_th/thumb.webp",
+                      "publishedAt":  "2026-12-21T12:10:00Z"
                   },
                   {
                       "id":  "notif_20261221_002",
@@ -36,8 +36,8 @@
                                     },
                       "badge":  "NEW • 2-Ad Unlock",
                       "adCost":  2,
-                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-3d-launcher-01@v1.0.0/packs/zemae_3d_launcher_01_royal_gold_vault/thumb.webp",
-                      "publishedAt":  "2026-12-21T08:36:28Z"
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-3d-launcher-01@v1.0.1/packs/zemae_3d_launcher_01_royal_gold_vault/thumb.webp",
+                      "publishedAt":  "2026-12-21T12:10:00Z"
                   },
                   {
                       "id":  "notif_20261221_003",
@@ -54,8 +54,8 @@
                                     },
                       "badge":  "NEW • 2-Ad Unlock",
                       "adCost":  2,
-                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-live-wallpaper-01@v1.0.0/packs/zemae_live_wallpaper_01_royal_gold_silk_lw/thumb.webp",
-                      "publishedAt":  "2026-12-21T08:36:28Z"
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-live-wallpaper-01@v1.0.1/packs/zemae_live_wallpaper_01_royal_gold_silk_lw/thumb.webp",
+                      "publishedAt":  "2026-12-21T12:10:00Z"
                   },
                   {
                       "id":  "notif_20261221_004",
@@ -72,8 +72,8 @@
                                     },
                       "badge":  "NEW • 2-Ad Unlock",
                       "adCost":  2,
-                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-icon-packs-01@v1.0.0/packs/zemae_icon_packs_01_royal_baroque_gold/thumb.webp",
-                      "publishedAt":  "2026-12-21T08:36:28Z"
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-icon-packs-01@v1.0.1/packs/zemae_icon_packs_01_royal_baroque_gold/thumb.webp",
+                      "publishedAt":  "2026-12-21T12:10:00Z"
                   },
                   {
                       "id":  "notif_20261221_005",
@@ -90,8 +90,8 @@
                                     },
                       "badge":  "NEW • 2-Ad Unlock",
                       "adCost":  2,
-                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-gestures-01@v1.0.0/packs/zemae_gestures_01_royal_gold_ribbon_gs/thumb.webp",
-                      "publishedAt":  "2026-12-21T08:36:28Z"
+                      "thumbUrl":  "https://cdn.jsdelivr.net/gh/jai6200/zemae-gestures-01@v1.0.1/packs/zemae_gestures_01_royal_gold_ribbon_gs/thumb.webp",
+                      "publishedAt":  "2026-12-21T12:10:00Z"
                   }
               ]
 }
